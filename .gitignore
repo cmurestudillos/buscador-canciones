@@ -1,0 +1,9 @@
+.vscode
+/node_modules
+/dist
+/dist-ssr
+*.local
+.vercel
+pnpm-debug.log*
+
+.vercel

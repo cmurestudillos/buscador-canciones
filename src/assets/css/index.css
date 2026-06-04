@@ -1,0 +1,322 @@
+:root {
+  --gradient: linear-gradient(90deg, #9ebd13 0%, #008552 100%);
+  --gradient-start: #9ebd13;
+  --gradient-end: #008552;
+  --bg: #f4f6f3;
+  --card-bg: #ffffff;
+  --text: #1c1c2e;
+  --text-muted: #6b7280;
+  --radius: 12px;
+  --shadow: 0 4px 20px rgba(0, 133, 82, 0.1);
+}
+
+/* ====== BASE ====== */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg);
+  font-family:
+    'Work Sans',
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    'Roboto',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: var(--text);
+}
+
+/* ====== HEADER ====== */
+.app-header {
+  background: var(--gradient);
+  padding: 2rem 0;
+}
+
+.app-header .logo-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  margin-bottom: 1.5rem;
+}
+
+.app-header h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+  margin: 0;
+  color: #fff;
+}
+
+.app-header label {
+  display: block;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  margin-bottom: 0.4rem;
+}
+
+.app-header .form-control {
+  background-color: rgba(255, 255, 255, 0.15);
+  border: 1.5px solid rgba(255, 255, 255, 0.35);
+  border-radius: 8px;
+  color: #fff;
+  font-size: 0.95rem;
+  padding: 0.65rem 0.9rem;
+  transition:
+    background 0.2s,
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+
+.app-header .form-control::placeholder {
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.app-header .form-control:focus {
+  background-color: rgba(255, 255, 255, 0.25);
+  border-color: rgba(255, 255, 255, 0.75);
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.18);
+  color: #fff;
+  outline: none;
+}
+
+.app-header .alert-error {
+  background-color: rgba(220, 53, 69, 0.85);
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  padding: 0.6rem 1rem;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+/* ====== SEARCH BUTTON ====== */
+.btn-search {
+  display: block;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.18);
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  padding: 0.75rem 1.5rem;
+  transition: all 0.25s;
+}
+
+.btn-search:hover {
+  background: rgba(255, 255, 255, 0.3);
+  border-color: #fff;
+  color: #fff;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+.btn-search:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+.btn-search:focus {
+  outline: 2px solid rgba(255, 255, 255, 0.7);
+  outline-offset: 2px;
+}
+
+/* ====== MAIN CONTENT ====== */
+.main-content {
+  padding: 2.5rem 0 5rem;
+}
+
+/* ====== INFO CARD ====== */
+.info-card {
+  border: none !important;
+  border-radius: var(--radius) !important;
+  box-shadow: var(--shadow) !important;
+  overflow: hidden;
+  margin-bottom: 2rem;
+}
+
+.info-card .card-header {
+  background: var(--gradient);
+  color: #fff;
+  border-bottom: none;
+  padding: 0.9rem 1.25rem;
+}
+
+.info-card .card-header h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: 0.3px;
+}
+
+.info-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.genre-badge {
+  display: inline-block;
+  background: var(--gradient);
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.3em 0.8em;
+  border-radius: 20px;
+  letter-spacing: 0.3px;
+}
+
+.section-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--text-muted);
+  margin-bottom: 0.35rem;
+}
+
+.bio-text {
+  font-size: 0.88rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+  max-height: 220px;
+  overflow-y: auto;
+  padding-right: 0.4rem;
+  scrollbar-width: thin;
+  scrollbar-color: var(--gradient-end) #eee;
+}
+
+.bio-text::-webkit-scrollbar {
+  width: 4px;
+}
+
+.bio-text::-webkit-scrollbar-thumb {
+  background: var(--gradient-end);
+  border-radius: 4px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 1.25rem;
+  margin-top: 0.75rem;
+}
+
+.social-icons a {
+  text-decoration: none;
+  transition:
+    transform 0.2s,
+    opacity 0.2s;
+}
+
+.social-icons a:hover {
+  transform: scale(1.12);
+  opacity: 0.8;
+}
+
+.social-icons i {
+  font-size: 1.75rem;
+}
+
+.fa-facebook {
+  color: #3b5998;
+}
+.fa-twitter {
+  color: #1da1f2;
+}
+.fa-lastfm {
+  color: #d51007;
+}
+
+/* ====== LYRICS ====== */
+.lyrics-card {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.lyrics-card h2 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text);
+  padding-bottom: 0.65rem;
+  margin-bottom: 1.25rem;
+  border-bottom: 3px solid;
+  border-image: linear-gradient(90deg, #9ebd13 0%, #008552 100%) 1;
+}
+
+.letra {
+  white-space: pre-wrap;
+  font-size: 0.92rem;
+  line-height: 2;
+  color: var(--text-muted);
+}
+
+/* ====== FOOTER ====== */
+.app-footer {
+  background: var(--gradient);
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 0.6rem 1rem;
+  text-align: center;
+  z-index: 1030;
+}
+
+.app-footer span {
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 0.82rem;
+}
+
+/* ====== SPINNER ====== */
+.spinner-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 0;
+  gap: 1rem;
+}
+
+.spinner-ring {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 4px solid rgba(0, 133, 82, 0.15);
+  border-top-color: var(--gradient-start);
+  border-right-color: var(--gradient-end);
+  animation: spin 0.75s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.spinner-text {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+/* ====== BUTTON LOADING STATE ====== */
+.btn-search:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
