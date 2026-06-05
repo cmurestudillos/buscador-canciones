@@ -1,5 +1,4 @@
 import { useState, useRef } from 'react';
-import logo from '../assets/img/logo.png';
 import type { Busqueda } from '../types';
 
 interface FormularioProps {
@@ -47,7 +46,13 @@ const Formulario = ({ guardarBusquedaLetra, cargando, limpiarError }: Formulario
     <header className="app-header">
       <div className="container">
         <div className="logo-wrapper">
-          <img src={logo} alt="logo" width="52" height="52" />
+          <div className="eq-bars">
+            <div className="eq-bar"></div>
+            <div className="eq-bar"></div>
+            <div className="eq-bar"></div>
+            <div className="eq-bar"></div>
+            <div className="eq-bar"></div>
+          </div>
           <h1>Buscador de Canciones</h1>
         </div>
         {errorCampos && <div className="alert-error">Todos los campos son obligatorios</div>}
