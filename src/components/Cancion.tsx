@@ -7,8 +7,13 @@ const Cancion = ({ letra }: CancionProps) => {
 
   return (
     <div className="lyrics-card">
-      <h2>Letra de la Canci&oacute;n</h2>
-      <p className="letra">{letra}</p>
+      <div className="lyrics-header">
+        <i className="fas fa-music"></i>
+        <h2>Letra de la Canci&oacute;n</h2>
+      </div>
+      <div className="lyrics-body">
+        <p className="letra">{letra}</p>
+      </div>
     </div>
   );
 };
